@@ -855,14 +855,15 @@ def t_stage(c):
 .blk{{left:0;top:{cut}px;width:{W}px;height:{H - cut}px;background:{c.spot}}}
 .tt{{left:{M + ox}px;top:{cut + 96}px;font:900 150px/.92 Paperlogy;letter-spacing:-.04em;color:{INK};text-transform:uppercase;transform:scaleY(1.25);
 transform-origin:top left;width:max-content;z-index:4}}
-.lb{{left:{M + ox}px;top:{cut + 30}px;border:2px solid {INK};font:700 22px SCDream;padding:6px 12px 4px;z-index:4}}
-.who{{left:{M + ox + 140}px;top:{cut + 32}px;font:700 26px/1.3 SCDream;color:{INK};z-index:4}}
+.row{{left:{M + ox}px;top:{cut + 30}px;display:flex;gap:20px;align-items:center;z-index:4}}
+.lb{{border:2px solid {INK};font:700 22px SCDream;padding:6px 12px 4px}}
+.who{{font:700 26px/1.3 SCDream;color:{INK}}}
 .dt{{right:{M}px;bottom:{M - 6}px;text-align:right;font:900 96px/.9 Paperlogy;letter-spacing:-.03em;color:{INK};z-index:5}}
 .dt span{{display:block;font:900 44px/1 Paperlogy}}
 """
     body = f"""<div class='abs pic'></div><div class='abs blk'></div><div class='grain' style='opacity:.3'></div>
 <div class='abs tt title anchor' data-fit data-maxw='{W - 2 * M - ox}' data-maxh='290'>{"<br>".join(esc(x) for x in split_lines(c.album))}</div>
-<div class='abs lb'>{esc(c.spec.get('type', ''))}</div><div class='abs who'>{esc(c.artist)}</div>
+<div class='abs row'><div class='lb'>{esc(c.spec.get('type', ''))}</div><div class='who'>{esc(c.artist)}</div></div>
 <div class='abs dt'>{esc(day)}<span>{esc(mon)}</span></div>
 {head(c, dark=True)}{foot(c)}"""
     return c.spot, css, body

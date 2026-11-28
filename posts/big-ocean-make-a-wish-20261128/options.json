@@ -1,0 +1,72 @@
+{
+ "photoStyle": "raw",
+ "credit": "파라스타엔터테인먼트",
+ "photos": {
+  "p1": {
+   "url": "https://7lgigmttrjuyfehsudec15072.edge.naverncp.com/news/photo/202611/1021203_2045001_9500.jpg",
+   "page": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1021203",
+   "note": "콘셉트 포토(바에서 촛불을 든 세 멤버)"
+  },
+  "p2": {
+   "url": "https://cdn.topstarnews.net/news/photo/202611/16288249_2102029_3529.jpg",
+   "page": "https://www.topstarnews.net/news/articleView.html?idxno=16288249",
+   "note": "콘셉트 포토(초상화 방, 촛불 든 세 멤버)"
+  },
+  "p3": {
+   "url": "https://7lgigmttrjuyfehsudec15072.edge.naverncp.com/news/photo/202611/1022276_2047361_5460.jpg",
+   "page": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1022276",
+   "note": "뮤직비디오 티저 장면 모음(런던 거리 신문)"
+  }
+ },
+ "cards": {
+  "album": [
+   {
+    "template": "stage",
+    "photo": "p1",
+    "crop": [
+     0.0,
+     0.26,
+     1.0,
+     0.72
+    ],
+    "basis": "소개",
+    "why": "사람들의 희망인 촛불을 지키는 신사 요원 콘셉트라, 바에서 촛불을 든 세 멤버를 무대 조명 아래 세웁니다."
+   },
+   {
+    "template": "nowplaying",
+    "basis": "위치",
+    "why": "god 원곡을 다시 부른 한 곡짜리 리메이크 싱글이라, 표지를 재생 화면에 올려 곡과 발매일을 한눈에 보여 줍니다."
+   }
+  ],
+  "1": [
+   {
+    "template": "polaroid",
+    "photo": "p2",
+    "crop": [
+     0.05,
+     0.08,
+     0.95,
+     0.78
+    ],
+    "lines": [
+     "촛불",
+     "하나"
+    ],
+    "basis": "제목",
+    "why": "'촛불하나'라는 제목처럼, 촛불을 하나씩 든 세 멤버 사진을 폴라로이드로 꺼냅니다."
+   },
+   {
+    "template": "cinema",
+    "photo": "p3",
+    "crop": [
+     0.0,
+     0.76,
+     1.0,
+     1.0
+    ],
+    "basis": "소개",
+    "why": "런던에서 찍은 신사 요원 뮤직비디오라, 거리에서 신문으로 얼굴을 가린 장면을 영화 화면처럼 겁니다."
+   }
+  ]
+ }
+}
