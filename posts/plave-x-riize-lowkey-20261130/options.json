@@ -1,0 +1,84 @@
+{
+ "photoStyle": "raw",
+ "credit": "SM엔터테인먼트·블래스트",
+ "photos": {
+  "p1": {
+   "url": "https://cdn.topstarnews.net/news/photo/202611/16279801_2092198_113.jpg",
+   "page": "https://www.topstarnews.net/news/articleView.html?idxno=16279801",
+   "note": "티저 이미지(역 대합실에서 함께 춤추는 11명)"
+  },
+  "p2": {
+   "url": "https://img.tenasia.co.kr/photo/202611/BF.46587253.1.jpg",
+   "page": "https://www.tenasia.co.kr/article/2026113083554",
+   "note": "티저 이미지 콜라주(위 RIIZE 6명, 아래 PLAVE 5명 플랫폼)"
+  }
+ },
+ "cards": {
+  "album": [
+   {
+    "template": "nowplaying",
+    "basis": "위치",
+    "why": "두 팀이 처음 손잡은 한 곡짜리 연말 선물 싱글이라, 우주 정거장 같은 역 표지를 재생 화면에 올립니다."
+   },
+   {
+    "template": "editorial",
+    "bg": "spot",
+    "photo": "p1",
+    "crop": [
+     0.0,
+     0.25,
+     1.0,
+     1.0
+    ],
+    "basis": "소개",
+    "why": "두 팀 11명이 모두 보컬에 참여한 컬래버라, 역 대합실에 모인 11명 사진을 잡지 표지처럼 세웁니다."
+   }
+  ],
+  "1": [
+   {
+    "template": "motion",
+    "photo": "p1",
+    "crop": [
+     0.0,
+     0.3,
+     1.0,
+     1.0
+    ],
+    "zooms": [
+     [
+      0.25,
+      0.0,
+      0.6,
+      0.45
+     ],
+     [
+      0.6,
+      0.0,
+      1.0,
+      0.45
+     ],
+     [
+      0.0,
+      0.0,
+      0.35,
+      0.45
+     ]
+    ],
+    "basis": "소개",
+    "why": "불시착한 두 팀이 같은 리듬에 맞춰 함께 춤추는 곡이라, 11명이 한 동작으로 움직이는 사진을 움직임 컷으로 나눕니다."
+   },
+   {
+    "template": "cinema",
+    "photo": "p2",
+    "crop": [
+     0.0,
+     0.52,
+     1.0,
+     1.0
+    ],
+    "basis": "제목",
+    "why": "'Lowkey'처럼 조용히 둘만의 세계를 만드는 사랑이라, 다른 차원의 플랫폼에 선 PLAVE 다섯 멤버를 영화 화면처럼 겁니다."
+   }
+  ]
+ }
+}
