@@ -1,0 +1,63 @@
+{
+ "photoStyle": "raw",
+ "credit": "PUBG·스타쉽엔터테인먼트",
+ "photos": {
+  "g": {
+   "url": "https://cdn.gukjenews.com/news/photo/202611/3763796_3947996_242.png",
+   "page": "https://www.gukjenews.com/news/articleView.html?idxno=3763796",
+   "note": "뮤직비디오 티저 장면(밤 전장에 선 여섯 멤버와 연막탄)"
+  },
+  "c": {
+   "url": "https://img.tenasia.co.kr/photo/202611/BF.46551332.1.jpg",
+   "page": "https://www.tenasia.co.kr/article/2026112618444",
+   "note": "뮤직비디오 티저 장면 모음(3x3)"
+  }
+ },
+ "cards": {
+  "album": [
+   {
+    "template": "nowplaying",
+    "basis": "위치",
+    "why": "PUBG 음악 프로젝트 'THE SQUAD'의 첫 주자로 낸 한 곡짜리 싱글이라, 전장 일러스트 표지를 재생 화면에 올립니다."
+   },
+   {
+    "template": "neon",
+    "photo": "g",
+    "crop": [
+     0.15,
+     0.1,
+     1.0,
+     1.0
+    ],
+    "basis": "소개",
+    "why": "배틀로얄 게임의 생존 서사를 담은 곡이라, 밤 전장에 연막탄을 든 여섯 멤버를 네온 간판처럼 세웁니다."
+   }
+  ],
+  "1": [
+   {
+    "template": "cinema",
+    "photo": "g",
+    "crop": [
+     0.0,
+     0.1,
+     1.0,
+     1.0
+    ],
+    "basis": "소개",
+    "why": "살아남는 데 그치지 않고 판을 바꾸는 생존 서사라, 전장에 나란히 선 여섯 멤버를 영화 장면처럼 넓게 겁니다."
+   },
+   {
+    "template": "bloom",
+    "photo": "c",
+    "crop": [
+     0.0,
+     0.335,
+     0.333,
+     0.665
+    ],
+    "basis": "제목",
+    "why": "'Renegade'(반항아)라는 제목을 크게 세우고, 비난을 가볍게 넘기는 두 멤버의 도발적인 근접 장면을 작게 둡니다."
+   }
+  ]
+ }
+}
