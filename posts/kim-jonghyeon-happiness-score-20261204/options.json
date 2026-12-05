@@ -1,0 +1,104 @@
+{
+ "photoStyle": "raw",
+ "credit": "에버모어엔터테인먼트",
+ "photos": {
+  "j": {
+   "url": "https://news.nateimg.co.kr/orgImg/kz/2026/12/02/news-p.v1.20261202.e995c82661224c169b2ffa448dab923d_P1.jpg",
+   "page": "https://m.news.nate.com/view/20261202n38734",
+   "note": "티저 이미지(흰 배경, 블랙 재킷)"
+  },
+  "r": {
+   "url": "https://cdn.frame-less.co.kr/news/photo/202612/6320_16958_2020.jpg",
+   "page": "https://www.frame-less.co.kr/news/articleView.html?idxno=6320",
+   "note": "티저 이미지(어두운 골목, 가죽 재킷)"
+  },
+  "g": {
+   "url": "https://thumbnews.nateimg.co.kr/view610///news.nateimg.co.kr/orgImg/kz/2026/12/02/news-p.v1.20261202.63ed11018e6044ee8e2631d471492580_P1.jpg",
+   "page": "https://m.news.nate.com/view/20261202n38734",
+   "note": "티저 이미지(햇살 드는 방에서 기타 연주)"
+  },
+  "u": {
+   "url": "https://news.nateimg.co.kr/orgImg/my/2026/12/02/2026120216182075576_l.jpg",
+   "page": "https://m.news.nate.com/view/20261202n29897",
+   "note": "티저 이미지(햇살 속에서 위를 올려다봄)"
+  }
+ },
+ "cards": {
+  "album": [
+   {
+    "template": "nowplaying",
+    "basis": "위치",
+    "why": "군 전역 후 처음 낸 싱글이라, 빈티지 TV 화면 표지를 재생 화면에 올립니다."
+   },
+   {
+    "template": "editorial",
+    "bg": "spot",
+    "photo": "r",
+    "crop": [
+     0,
+     0.05,
+     1,
+     0.75
+    ],
+    "basis": "소개",
+    "why": "한층 자유롭고 활기찬 새 출발이라, 골목에서 가죽 재킷을 입고 선 사진을 잡지 표지처럼 세웁니다."
+   }
+  ],
+  "1": [
+   {
+    "template": "cinema",
+    "photo": "g",
+    "crop": [
+     0,
+     0,
+     1,
+     0.95
+    ],
+    "basis": "소개",
+    "why": "남이 정한 기준 대신 일상 속 자신만의 행복을 찾자는 곡이라, 햇살 드는 방에서 기타를 치는 장면을 영화처럼 넓게 겁니다."
+   },
+   {
+    "template": "polaroid",
+    "photo": "j",
+    "crop": [
+     0.1,
+     0.02,
+     0.9,
+     0.6
+    ],
+    "lines": [
+     "행복",
+     "지수"
+    ],
+    "basis": "제목",
+    "why": "'행복에 점수를 매길 수 있다면?'이라는 물음처럼, 활짝 웃는 사진 한 장을 폴라로이드로 꺼냅니다."
+   }
+  ],
+  "2": [
+   {
+    "template": "notch",
+    "photo": "r",
+    "crop": [
+     0,
+     0.05,
+     1,
+     0.8
+    ],
+    "basis": "소개",
+    "why": "기타와 신시사이저가 이끄는 빠르고 경쾌한 반주만 남은 버전이라, 시크한 가죽 재킷 사진 한 장을 세웁니다."
+   },
+   {
+    "template": "clipboard",
+    "photo": "u",
+    "crop": [
+     0.05,
+     0,
+     0.75,
+     1
+    ],
+    "basis": "위치",
+    "why": "싱글을 닫는 반주 버전이라, 햇살 속에서 위를 올려다보는 사진을 메모처럼 끼워 둡니다."
+   }
+  ]
+ }
+}
