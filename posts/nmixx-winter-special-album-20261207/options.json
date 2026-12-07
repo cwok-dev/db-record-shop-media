@@ -1,0 +1,218 @@
+{
+ "photoStyle": "raw",
+ "credit": "JYP엔터테인먼트",
+ "photos": {
+  "s": {
+   "url": "https://cdn.topstarnews.net/news/photo/202611/16289409_2103599_1929.jpg",
+   "page": "https://global.topstarnews.net/en/articleView.html?idxno=16289409",
+   "note": "월드투어 앙코르 공연(검은 의상, 앉은 포즈)"
+  },
+  "w": {
+   "url": "https://cdn.topstarnews.net/news/photo/202611/16289409_2103598_1923.jpg",
+   "page": "https://global.topstarnews.net/en/articleView.html?idxno=16289409",
+   "note": "월드투어 앙코르 공연(흰 의상)"
+  },
+  "v": {
+   "url": "https://cdn.topstarnews.net/news/photo/202611/16289409_2103596_1910.jpg",
+   "page": "https://global.topstarnews.net/en/articleView.html?idxno=16289409",
+   "note": "월드투어 앙코르 공연(대형 스크린 아래 무대)"
+  },
+  "c": {
+   "url": "https://cdn.topstarnews.net/news/photo/202611/16289409_2103597_1916.jpg",
+   "page": "https://global.topstarnews.net/en/articleView.html?idxno=16289409",
+   "note": "월드투어 앙코르 공연장 객석"
+  },
+  "b": {
+   "url": "https://cdn.nc.press/news/photo/202612/632288_873634_4930.jpg",
+   "page": "https://www.nc.press/news/articleView.html?idxno=632288",
+   "note": "월드투어 앙코르 공연(푸른 조명 퍼포먼스)"
+  },
+  "y": {
+   "url": "https://cdn.nc.press/news/photo/202612/632288_873633_4917.jpg",
+   "page": "https://www.nc.press/news/articleView.html?idxno=632288",
+   "note": "월드투어 앙코르 공연(따뜻한 조명 퍼포먼스)"
+  },
+  "p": {
+   "url": "https://cdn.speconomy.com/news/photo/202611/420560_416911_725.jpg",
+   "page": "https://www.speconomy.com/news/articleView.html?idxno=420560",
+   "note": "단체 포즈 사진"
+  }
+ },
+ "cards": {
+  "album": [
+   {
+    "template": "nowplaying",
+    "basis": "위치",
+    "why": "첫 월드투어를 마치고 낸 여섯 곡짜리 디지털 스페셜 앨범이라, 눈 속 우주선 표지를 재생 화면에 올립니다."
+   },
+   {
+    "template": "stage",
+    "photo": "c",
+    "crop": [
+     0,
+     0,
+     1,
+     0.8
+    ],
+    "basis": "소개",
+    "why": "첫 월드투어를 마치고 팬덤 엔써에게 건네는 연말 앨범이라, 앙코르 공연장 객석을 공연 포스터처럼 세웁니다."
+   }
+  ],
+  "1": [
+   {
+    "template": "cinema",
+    "photo": "b",
+    "crop": [
+     0,
+     0.15,
+     1,
+     0.95
+    ],
+    "basis": "소개",
+    "why": "여러 장르를 오가는 데뷔곡을 새로 녹음한 버전이라, 푸른 조명 아래 여섯 멤버의 무대를 영화처럼 넓게 겁니다."
+   },
+   {
+    "template": "bloom",
+    "photo": "w",
+    "crop": [
+     0,
+     0.3,
+     1,
+     0.9
+    ],
+    "basis": "위치",
+    "why": "앨범을 여는 첫 곡이자 데뷔곡이라, 'O.O'를 크게 두고 흰 의상 무대 사진을 작게 둡니다."
+   }
+  ],
+  "2": [
+   {
+    "template": "notch",
+    "photo": "s",
+    "crop": [
+     0,
+     0,
+     1,
+     0.8
+    ],
+    "basis": "소개",
+    "why": "원곡 가사를 그대로 살리고 새 믹스를 더한 곡이라, 검은 의상으로 모인 무대 사진 한 장을 세웁니다."
+   },
+   {
+    "template": "oval",
+    "photo": "p",
+    "crop": [
+     0.15,
+     0,
+     0.85,
+     1
+    ],
+    "basis": "제목",
+    "why": "'TANK'라는 제목처럼 단단히 뭉친 여섯 멤버의 단체 사진을 조준경 같은 타원 액자에 담습니다."
+   }
+  ],
+  "3": [
+   {
+    "template": "gable",
+    "photo": "y",
+    "crop": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "basis": "소개",
+    "why": "브라스 세션이 더해진 장난스러운 곡이라, 따뜻한 조명 아래 팔을 뻗은 무대를 지붕 모양 제목 아래 둡니다."
+   },
+   {
+    "template": "stacked",
+    "photo": "v",
+    "crop": [
+     0,
+     0.5,
+     1,
+     0.95
+    ],
+    "basis": "제목",
+    "why": "운에 맡기는 주사위 'DICE'를 층층이 쌓고, 대형 스크린 아래 무대 사진을 얹습니다."
+   }
+  ],
+  "4": [
+   {
+    "template": "poster",
+    "photo": "w",
+    "crop": [
+     0,
+     0.25,
+     1,
+     0.95
+    ],
+    "basis": "소개",
+    "why": "무지개를 소재로 한 밝은 응원가라, 흰 의상의 다섯 멤버 무대를 포스터처럼 겁니다."
+   },
+   {
+    "template": "clipboard",
+    "photo": "s",
+    "crop": [
+     0,
+     0,
+     1,
+     0.8
+    ],
+    "basis": "위치",
+    "why": "앨범 한가운데 네 번째 곡이라, 검은 의상 무대 사진을 메모처럼 끼웁니다."
+   }
+  ],
+  "5": [
+   {
+    "template": "polaroid",
+    "photo": "p",
+    "crop": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "basis": "제목",
+    "why": "2022년 첫 시즌송을 다시 부른 'Funky Glitter Christmas'라, 함께 모인 단체 사진을 연말 사진처럼 폴라로이드로 꺼냅니다."
+   },
+   {
+    "template": "cinema",
+    "photo": "c",
+    "crop": [
+     0,
+     0.1,
+     1,
+     0.9
+    ],
+    "basis": "소개",
+    "why": "멤버들이 직접 코러스에 참여한 시즌송이라, 함께 노래하는 공연장 객석을 영화 화면처럼 겁니다."
+   }
+  ],
+  "6": [
+   {
+    "template": "full",
+    "photo": "v",
+    "crop": [
+     0,
+     0.1,
+     1,
+     1
+    ],
+    "basis": "소개",
+    "why": "월드투어 앙코르에서 처음 들려준 밴드 편곡이 타이틀이라, 대형 스크린 아래 서 있는 무대 사진을 크게 씁니다."
+   },
+   {
+    "template": "notch",
+    "photo": "w",
+    "crop": [
+     0,
+     0.25,
+     1,
+     0.95
+    ],
+    "basis": "위치",
+    "why": "앨범을 닫는 타이틀곡이라, 흰 의상으로 선 멤버들의 무대 사진 한 장을 세웁니다."
+   }
+  ]
+ }
+}
