@@ -1,0 +1,100 @@
+{
+ "photoStyle": "raw",
+ "credit": "ATRP",
+ "photos": {
+  "d": {
+   "url": "https://cdn.gpkorea.com/news/photo/202612/149316_317666_2434.jpg",
+   "page": "https://www.gpkorea.com/news/articleView.html?idxno=149316",
+   "note": "콘셉트 포토(흰 드레스로 앉은 전신, 일러스트 콜라주)"
+  },
+  "h": {
+   "url": "https://cdn.gpkorea.com/news/photo/202612/149316_317667_2443.jpg",
+   "page": "https://www.gpkorea.com/news/articleView.html?idxno=149316",
+   "note": "콘셉트 포토(머리에 손을 얹은 모습과 근접 콜라주)"
+  },
+  "f": {
+   "url": "https://cdn.gpkorea.com/news/photo/202612/149316_317668_2444.jpg",
+   "page": "https://www.gpkorea.com/news/articleView.html?idxno=149316",
+   "note": "콘셉트 포토(근접 두 컷 콜라주)"
+  },
+  "t": {
+   "url": "https://cdn.gpkorea.com/news/photo/202612/149316_317669_2445.jpg",
+   "page": "https://www.gpkorea.com/news/articleView.html?idxno=149316",
+   "note": "콘셉트 포토(머리 위 찻잔, 놀란 표정 콜라주)"
+  }
+ },
+ "cards": {
+  "album": [
+   {
+    "template": "nowplaying",
+    "basis": "위치",
+    "why": "데뷔 10년 차에 팬들에게 건네는 크리스마스 싱글이라, 케이크 위 사진처럼 꾸민 표지를 재생 화면에 올립니다."
+   },
+   {
+    "template": "editorial",
+    "bg": "spot",
+    "photo": "d",
+    "crop": [
+     0.05,
+     0.08,
+     0.8,
+     0.92
+    ],
+    "basis": "소개",
+    "why": "레트로하고 키치한 동화 속 공주 콘셉트라, 흰 드레스로 앉은 일러스트 콜라주를 잡지 표지처럼 세웁니다."
+   }
+  ],
+  "1": [
+   {
+    "template": "polaroid",
+    "photo": "t",
+    "crop": [
+     0.0,
+     0.35,
+     0.65,
+     1.0
+    ],
+    "basis": "소개",
+    "why": "트리를 꾸미며 누군가를 기다리는 설렘을 노래한 캐럴이라, 머리 위에 찻잔을 올린 장난스러운 사진을 폴라로이드로 꺼냅니다."
+   },
+   {
+    "template": "bloom",
+    "photo": "f",
+    "crop": [
+     0.05,
+     0.05,
+     0.95,
+     0.52
+    ],
+    "basis": "제목",
+    "why": "'Christmas Tree'를 크게 두고, 머리에 손을 얹은 근접 사진을 작게 둡니다."
+   }
+  ],
+  "2": [
+   {
+    "template": "notch",
+    "photo": "h",
+    "crop": [
+     0.25,
+     0.0,
+     0.85,
+     0.48
+    ],
+    "basis": "위치",
+    "why": "싱글을 닫는 반주 버전이라, 흰 드레스로 머리에 손을 얹은 사진 한 장을 세웁니다."
+   },
+   {
+    "template": "clipboard",
+    "photo": "d",
+    "crop": [
+     0.05,
+     0.08,
+     0.8,
+     0.92
+    ],
+    "basis": "소개",
+    "why": "스트링과 피아노만 남은 반주 버전이라, 손그림 일러스트로 꾸민 전신 사진을 메모처럼 끼웁니다."
+   }
+  ]
+ }
+}
