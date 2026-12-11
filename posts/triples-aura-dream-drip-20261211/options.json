@@ -1,0 +1,64 @@
+{
+ "photoStyle": "raw",
+ "credit": "모드하우스",
+ "photos": {
+  "r": {
+   "url": "https://cdn.nc.press/news/photo/202612/633058_875553_1254.jpg",
+   "page": "https://www.nc.press/news/articleView.html?idxno=633058",
+   "note": "단체 사진(창가에 나란히 앉은 네 멤버)"
+  },
+  "m": {
+   "url": "https://www.cbci.co.kr/news/photo/202612/635119_436829_4243.jpg",
+   "page": "https://www.cbci.co.kr/news/articleView.html?idxno=635119",
+   "note": "뮤직비디오 티저 장면 모음(네 멤버 근접, 유리병, 로고)"
+  }
+ },
+ "cards": {
+  "album": [
+   {
+    "template": "nowplaying",
+    "basis": "위치",
+    "why": "Aria에 이은 두 번째 발라드 유닛의 첫 싱글이라, 네 멤버 표지를 재생 화면에 올립니다."
+   },
+   {
+    "template": "editorial",
+    "bg": "spot",
+    "photo": "r",
+    "crop": [
+     0.1,
+     0,
+     0.9,
+     1
+    ],
+    "basis": "소개",
+    "why": "팬 투표로 뽑힌 네 멤버가 꾸린 겨울 발라드 유닛이라, 창가에 나란히 앉은 단체 사진을 잡지 표지처럼 세웁니다."
+   }
+  ],
+  "1": [
+   {
+    "template": "cinema",
+    "photo": "m",
+    "crop": [
+     0,
+     0,
+     1,
+     0.5
+    ],
+    "basis": "소개",
+    "why": "네 멤버의 보컬을 앞세운 겨울 발라드라, 뮤직비디오 티저 속 네 얼굴을 영화 장면처럼 겁니다."
+   },
+   {
+    "template": "bloom",
+    "photo": "m",
+    "crop": [
+     0,
+     0.5,
+     0.5,
+     0.75
+    ],
+    "basis": "제목",
+    "why": "'Dream Drip'이라는 제목처럼 꿈이 방울져 담긴 듯한 유리병 장면을 작게 두고 제목을 크게 세웁니다."
+   }
+  ]
+ }
+}
