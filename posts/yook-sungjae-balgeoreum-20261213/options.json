@@ -1,0 +1,63 @@
+{
+ "photoStyle": "raw",
+ "credit": "아이윌미디어",
+ "photos": {
+  "p": {
+   "url": "https://news.nateimg.co.kr/orgImg/ed/2026/12/12/PS26121200408.jpg",
+   "page": "https://m.news.nate.com/view/20261212n06684",
+   "note": "프로필 사진(검은 니트, 팔짱)"
+  },
+  "f": {
+   "url": "https://news.nateimg.co.kr/orgImg/tt/2026/12/13/news-p.v1.20261213.ef67f4b05a904e439aeb22a95233f968_P1.jpg",
+   "page": "https://m.news.nate.com/view/20261213n11970",
+   "note": "단독 팬미팅 사진 모음(무대에서 노래하는 모습 등)"
+  }
+ },
+ "cards": {
+  "album": [
+   {
+    "template": "nowplaying",
+    "basis": "위치",
+    "why": "겨울에 맞춰 낸 발라드 싱글 한 곡이라, 언덕을 걸어가는 실루엣 표지를 재생 화면에 올립니다."
+   },
+   {
+    "template": "stage",
+    "photo": "f",
+    "crop": [
+     0,
+     0.27,
+     1,
+     0.52
+    ],
+    "basis": "위치",
+    "why": "단독 팬미팅에서 처음 들려준 곡이라, 팬미팅 무대에서 노래하는 장면을 공연 포스터처럼 세웁니다."
+   }
+  ],
+  "1": [
+   {
+    "template": "polaroid",
+    "photo": "p",
+    "crop": [
+     0.05,
+     0.1,
+     0.95,
+     0.85
+    ],
+    "basis": "소개",
+    "why": "담백하고 따뜻한 음색으로 마지막 인사를 건네는 발라드라, 차분하게 정면을 보는 사진을 폴라로이드로 꺼냅니다."
+   },
+   {
+    "template": "gable",
+    "photo": "p",
+    "crop": [
+     0,
+     0.15,
+     1,
+     0.75
+    ],
+    "basis": "제목",
+    "why": "각자의 길로 떠나는 '발걸음'을 축복하는 곡이라, 제목을 지붕 모양으로 세우고 차분한 사진을 아래 둡니다."
+   }
+  ]
+ }
+}
