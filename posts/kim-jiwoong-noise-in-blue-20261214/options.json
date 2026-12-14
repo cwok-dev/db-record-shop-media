@@ -1,0 +1,240 @@
+{
+ "photoStyle": "raw",
+ "credit": "YY엔터테인먼트",
+ "photos": {
+  "L": {
+   "url": "https://news.nateimg.co.kr/orgImg/sd/2026/12/14/135196238.1.jpg",
+   "page": "https://m.news.nate.com/view/20261214n19883",
+   "note": "콘셉트 포토(파란 조명, 가죽 재킷 옆모습)"
+  },
+  "X": {
+   "url": "https://thumbnews.nateimg.co.kr/view610///news.nateimg.co.kr/orgImg/sd/2026/12/14/135196239.1.jpg",
+   "page": "https://m.news.nate.com/view/20261214n19883",
+   "note": "콘셉트 포토(붉은 선이 비친 얼굴 근접)"
+  },
+  "W": {
+   "url": "https://thumbnews.nateimg.co.kr/view610///news.nateimg.co.kr/orgImg/sd/2026/12/14/135196240.1.jpg",
+   "page": "https://m.news.nate.com/view/20261214n19883",
+   "note": "콘셉트 포토(흰 셔츠, 턱을 괸 모습)"
+  },
+  "H": {
+   "url": "https://thumbnews.nateimg.co.kr/view610///news.nateimg.co.kr/orgImg/sd/2026/12/14/135196241.1.jpg",
+   "page": "https://m.news.nate.com/view/20261214n19883",
+   "note": "콘셉트 포토(흰 셔츠, 머리에 손을 얹은 모습)"
+  },
+  "D": {
+   "url": "https://thumbnews.nateimg.co.kr/view610///news.nateimg.co.kr/orgImg/sd/2026/12/14/135196242.1.jpg",
+   "page": "https://m.news.nate.com/view/20261214n19883",
+   "note": "콘셉트 포토(어두운 가죽 재킷과 액세서리)"
+  },
+  "S": {
+   "url": "https://news.nateimg.co.kr/orgImg/sd/2026/11/25/135086401.1.png",
+   "page": "https://m.news.nate.com/view/20261125n10909",
+   "note": "스포일러 필름 장면 모음(투명 의자, 노이즈 화면)"
+  }
+ },
+ "cards": {
+  "album": [
+   {
+    "template": "nowplaying",
+    "basis": "위치",
+    "why": "다섯 달 동안 매달 낸 싱글에 신곡을 더해 생일에 묶은 첫 EP라, 파란 표지를 재생 화면에 올려 일곱 곡을 보여 줍니다."
+   },
+   {
+    "template": "editorial",
+    "photo": "L",
+    "crop": [
+     0,
+     0,
+     1,
+     0.65
+    ],
+    "basis": "소개",
+    "why": "'파랑'을 사랑과 그리움이 머무는 세계로 설정한 앨범이라, 파란 조명 아래 옆모습 사진을 잡지 표지처럼 세웁니다.",
+    "bg": "spot"
+   }
+  ],
+  "1": [
+   {
+    "template": "polaroid",
+    "photo": "H",
+    "crop": [
+     0,
+     0,
+     1,
+     0.8
+    ],
+    "basis": "소개",
+    "why": "곁을 지켜 준 사람들에게 다시 다가가려는 마음의 시작이라, 밝은 흰 셔츠 사진을 폴라로이드로 꺼냅니다."
+   },
+   {
+    "template": "gable",
+    "photo": "D",
+    "crop": [
+     0,
+     0,
+     1,
+     0.8
+    ],
+    "basis": "제목",
+    "why": "'CLOSER'를 지붕 모양으로 세우고, 정면을 보는 가죽 재킷 사진을 아래 둡니다."
+   }
+  ],
+  "2": [
+   {
+    "template": "notch",
+    "photo": "W",
+    "crop": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "basis": "소개",
+    "why": "두 사람만 알아보는 신호를 노래한 곡이라, 턱을 괴고 살짝 바라보는 사진 한 장을 세웁니다."
+   },
+   {
+    "template": "clipboard",
+    "photo": "X",
+    "crop": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "basis": "위치",
+    "why": "EP의 두 번째 곡이자 8월 싱글이라, 얼굴 근접 사진을 메모처럼 끼웁니다."
+   }
+  ],
+  "3": [
+   {
+    "template": "cinema",
+    "photo": "S",
+    "crop": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "basis": "소개",
+    "why": "밤의 도시를 함께 달리는 설렘을 그린 곡이라, 어두운 티저 필름 장면을 영화 화면처럼 겁니다."
+   },
+   {
+    "template": "bloom",
+    "photo": "H",
+    "crop": [
+     0,
+     0,
+     1,
+     0.8
+    ],
+    "basis": "제목",
+    "why": "'DRIVE'를 크게 두고, 흰 셔츠 사진을 작게 두어 산뜻하게 정리합니다."
+   }
+  ],
+  "4": [
+   {
+    "template": "clipboard",
+    "photo": "D",
+    "crop": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "basis": "소개",
+    "why": "아낌없는 사랑을 오래 간직하겠다는 약속을 담은 곡이라, 정면을 보는 가죽 재킷 사진을 오래 붙여 둘 메모처럼 끼웁니다."
+   },
+   {
+    "template": "oval",
+    "photo": "W",
+    "crop": [
+     0.05,
+     0.05,
+     0.95,
+     0.85
+    ],
+    "basis": "위치",
+    "why": "EP 한가운데 네 번째 곡이라, 흰 셔츠 사진을 타원 액자에 담습니다."
+   }
+  ],
+  "5": [
+   {
+    "template": "gable",
+    "photo": "X",
+    "crop": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "basis": "소개",
+    "why": "이별 뒤에도 남는 기억의 잔상을 그린 곡이라, 붉은 선이 비친 얼굴 근접 사진을 지붕 모양 제목 아래 둡니다."
+   },
+   {
+    "template": "polaroid",
+    "photo": "H",
+    "crop": [
+     0,
+     0,
+     1,
+     0.8
+    ],
+    "basis": "위치",
+    "why": "다섯 번째이자 마지막 월간 싱글이라, 흰 셔츠 사진을 폴라로이드로 꺼내 한 장씩 모아 온 기록처럼 보여 줍니다."
+   }
+  ],
+  "6": [
+   {
+    "template": "cctv",
+    "photo": "L",
+    "crop": [
+     0,
+     0,
+     1,
+     0.7
+    ],
+    "basis": "소개",
+    "why": "멈추지 않는 생각과 보이지 않는 소음을 그린 타이틀 신곡이라, 파란 조명 아래 옆모습을 노이즈 낀 감시 화면으로 짚습니다."
+   },
+   {
+    "template": "poster",
+    "photo": "W",
+    "crop": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "basis": "위치",
+    "why": "EP의 타이틀이자 유일한 신곡이라, 흰 셔츠 사진을 포스터처럼 크게 겁니다."
+   }
+  ],
+  "7": [
+   {
+    "template": "bloom",
+    "photo": "D",
+    "crop": [
+     0,
+     0,
+     1,
+     0.7
+    ],
+    "basis": "위치",
+    "why": "EP를 닫는 반주 버전이라, 'NOISE (Inst.)'를 크게 두고 가죽 재킷 사진을 작게 둡니다."
+   },
+   {
+    "template": "polaroid",
+    "photo": "X",
+    "crop": [
+     0,
+     0,
+     1,
+     0.85
+    ],
+    "basis": "소개",
+    "why": "몽환적인 편곡만 남은 마지막 트랙이라, 붉은 선이 비친 얼굴 근접 사진을 폴라로이드로 조용히 꺼냅니다."
+   }
+  ]
+ }
+}
