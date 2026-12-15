@@ -1,0 +1,94 @@
+{
+ "photoStyle": "raw",
+ "credit": "카펜터즈아트리퍼블릭",
+ "photos": {
+  "c": {
+   "url": "https://cdn.stardailynews.co.kr/news/photo/202612/604251_604684_3917.jpg",
+   "page": "https://www.stardailynews.co.kr/news/articleView.html?idxno=604251",
+   "note": "뮤직비디오 티저 장면(촛불과 연기 속 삭발한 모습)"
+  },
+  "h": {
+   "url": "https://wimg.mk.co.kr/news/cms/202612/10/news-p.v1.20261210.c100d9dcccad4c11ae4d4e11d8257ac4_P1.jpg",
+   "page": "https://www.mksports.co.kr/news/entertain/12230917",
+   "note": "뮤직비디오 티저 장면(고개 숙인 삭발 옆모습)"
+  },
+  "n": {
+   "url": "https://img.tenasia.co.kr/photo/202612/BF.46685432.1.jpg",
+   "page": "https://www.tenasia.co.kr/article/2026120990294",
+   "note": "뮤직비디오 티저 장면(밤거리 빛 번짐 속 얼굴)"
+  }
+ },
+ "cards": {
+  "album": [
+   {
+    "template": "nowplaying",
+    "basis": "위치",
+    "why": "한 달 만에 다시 낸 타이틀곡과 연주곡 두 트랙 싱글이라, 소파 옆에 선 표지를 재생 화면에 올립니다."
+   },
+   {
+    "template": "neon",
+    "photo": "c",
+    "crop": [
+     0.3,
+     0,
+     1,
+     1
+    ],
+    "basis": "소개",
+    "why": "삭발한 모습으로 달라진 분위기를 예고한 싱글이라, 촛불과 연기 속 티저 장면을 네온 간판처럼 세웁니다."
+   }
+  ],
+  "1": [
+   {
+    "template": "cinema",
+    "photo": "n",
+    "crop": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "basis": "소개",
+    "why": "듣는 이 모두를 자신을 치유하는 'Doctor'로 부르는 곡이라, 밤거리 빛 번짐 속 얼굴 장면을 영화 화면처럼 겁니다."
+   },
+   {
+    "template": "bloom",
+    "photo": "h",
+    "crop": [
+     0.1,
+     0,
+     0.9,
+     1
+    ],
+    "basis": "제목",
+    "why": "'Doctor'를 크게 세우고, 고개를 숙인 삭발 옆모습을 작게 둡니다."
+   }
+  ],
+  "2": [
+   {
+    "template": "player",
+    "photo": "h",
+    "crop": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "basis": "위치",
+    "why": "보컬을 걷어낸 연주 버전이라, 뮤직비디오 티저 장면을 재생 화면에 띄워 사운드만 남은 느낌을 줍니다."
+   },
+   {
+    "template": "clipboard",
+    "photo": "c",
+    "crop": [
+     0.2,
+     0,
+     1,
+     1
+    ],
+    "basis": "소개",
+    "why": "신스와 기타, 베이스가 받치는 밴드 사운드만 남은 트랙이라, 촛불 장면을 메모처럼 끼웁니다."
+   }
+  ]
+ }
+}
