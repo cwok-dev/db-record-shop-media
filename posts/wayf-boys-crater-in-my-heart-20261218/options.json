@@ -1,0 +1,69 @@
+{
+ "photoStyle": "raw",
+ "credit": "WAYF BOYS 소속사 제공",
+ "photos": {
+  "b": {
+   "url": "https://cdn.topstarnews.net/news/photo/202612/16304009_2121174_1353.jpg",
+   "page": "https://www.topstarnews.net/news/articleView.html?idxno=16304009",
+   "note": "콘셉트 포토(주황 벽 앞 흔들린 모습)"
+  },
+  "g": {
+   "url": "https://cdn.topstarnews.net/news/photo/202612/16304009_2121172_1341.jpg",
+   "page": "https://www.topstarnews.net/news/articleView.html?idxno=16304009",
+   "note": "콘셉트 포토(안경 쓴 근접)"
+  },
+  "t": {
+   "url": "https://img.tenasia.co.kr/photo/202612/BF.46747295.1.jpg",
+   "page": "https://www.tenasia.co.kr/article/2026121599264",
+   "note": "시네마틱 티저 장면(초록빛 밤 장면 두 컷)"
+  }
+ },
+ "cards": {
+  "album": [
+   {
+    "template": "nowplaying",
+    "basis": "위치",
+    "why": "느린 R&B 러브송 한 곡으로 돌아온 싱글이라, 우주에서 떨어지는 듯한 표지를 재생 화면에 올립니다."
+   },
+   {
+    "template": "editorial",
+    "bg": "spot",
+    "photo": "b",
+    "crop": [
+     0.1,
+     0,
+     0.9,
+     1
+    ],
+    "basis": "소개",
+    "why": "이별 뒤 마음에 패인 공허함을 그린 싱글이라, 흔들려 흐릿하게 남은 모습의 사진을 잡지 표지처럼 세웁니다."
+   }
+  ],
+  "1": [
+   {
+    "template": "cinema",
+    "photo": "t",
+    "crop": [
+     0,
+     0,
+     1,
+     0.5
+    ],
+    "basis": "소개",
+    "why": "방황하는 청춘을 그린 독립영화 같은 티저로 예고한 곡이라, 초록빛 밤 장면을 영화 화면처럼 겁니다."
+   },
+   {
+    "template": "polaroid",
+    "photo": "g",
+    "crop": [
+     0,
+     0,
+     1,
+     0.85
+    ],
+    "basis": "위치",
+    "why": "싱글에 실린 단 한 곡이라, 안경 너머로 정면을 보는 근접 사진 한 장을 폴라로이드로 꺼냅니다."
+   }
+  ]
+ }
+}
