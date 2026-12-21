@@ -1,0 +1,68 @@
+{
+ "photoStyle": "raw",
+ "credit": "JYP엔터테인먼트",
+ "photos": {
+  "g": {
+   "url": "https://www.yesasia.ru/wp-content/uploads/2026/12/khyondzhin-iz-stray-kids-neozhidanno-vypustil-solnuyu-pesnyu-i-klip-dang-4343524574.webp",
+   "page": "https://www.yesasia.ru/article/2000447",
+   "note": "뮤직비디오 장면(흰 방, 푸른 셔츠의 현진과 사람들)"
+  },
+  "z": {
+   "url": "https://www.yesasia.ru/wp-content/uploads/2026/12/khyondzhin-iz-stray-kids-neozhidanno-vypustil-solnuyu-pesnyu-i-klip-dang-8924013501.webp",
+   "page": "https://www.yesasia.ru/article/2000447",
+   "note": "뮤직비디오 장면(흐릿하게 흔들린 근접)"
+  },
+  "s": {
+   "url": "https://igcazquhkwxtqsaqpznx.supabase.co/storage/v1/object/public/media/ig-articles/18110650790338440/0.jpg",
+   "page": "https://pap-magazine.com/article/hyunjin-surprise-gift-dang",
+   "note": "뮤직비디오 장면(푸른 셔츠 근접, 글리치)"
+  }
+ },
+ "cards": {
+  "album": [
+   {
+    "template": "nowplaying",
+    "basis": "위치",
+    "why": "예고 없이 내놓은 솔로 싱글 한 곡이라, 초록 '댕' 글자 표지를 재생 화면에 올립니다."
+   },
+   {
+    "template": "stage",
+    "photo": "g",
+    "crop": [
+     0,
+     0.05,
+     1,
+     0.95
+    ],
+    "basis": "소개",
+    "why": "개인 채널에 뮤직비디오와 함께 기습 공개한 곡이라, 흰 방 속 뮤직비디오 장면을 공연 포스터처럼 세웁니다."
+   }
+  ],
+  "1": [
+   {
+    "template": "cinema",
+    "photo": "z",
+    "crop": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "basis": "소개",
+    "why": "정신이 멍하고 어지러울 때 머릿속에 펼쳐지는 장면을 그린 곡이라, 흐릿하게 흔들린 뮤직비디오 근접 장면을 영화 화면처럼 겁니다."
+   },
+   {
+    "template": "bloom",
+    "photo": "s",
+    "crop": [
+     0,
+     0.3,
+     1,
+     0.78
+    ],
+    "basis": "제목",
+    "why": "'DANG'을 크게 세우고, 글리치가 지나가는 푸른 셔츠 근접 장면을 작게 둡니다."
+   }
+  ]
+ }
+}
