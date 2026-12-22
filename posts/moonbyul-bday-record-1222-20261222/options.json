@@ -1,0 +1,152 @@
+{
+ "photoStyle": "raw",
+ "credit": "RBW",
+ "photos": {
+  "M": {
+   "url": "https://cdn.topstarnews.net/news/photo/202612/16300211_2116285_363.jpg",
+   "page": "https://www.topstarnews.net/news/articleView.html?idxno=16300211",
+   "note": "티저 이미지(설산 앞에서 캠코더를 든 모습)"
+  },
+  "W": {
+   "url": "https://cdn.topstarnews.net/news/photo/202612/16300211_2116286_369.jpg",
+   "page": "https://www.topstarnews.net/news/articleView.html?idxno=16300211",
+   "note": "티저 이미지(창가에 기댄 파란 목도리)"
+  },
+  "R": {
+   "url": "https://cdn.topstarnews.net/news/photo/202612/16302785_2119409_1247.jpg",
+   "page": "https://www.topstarnews.net/news/articleView.html?idxno=16302785",
+   "note": "티저 장면(어스름한 방, 목도리를 두른 모습)"
+  },
+  "X": {
+   "url": "https://cdn.topstarnews.net/news/photo/202612/16302785_2119412_130.jpg",
+   "page": "https://www.topstarnews.net/news/articleView.html?idxno=16302785",
+   "note": "티저 장면(눈밭 위 상자)"
+  }
+ },
+ "cards": {
+  "album": [
+   {
+    "template": "nowplaying",
+    "basis": "위치",
+    "why": "생일에 맞춰 팬들에게 내놓은 네 곡짜리 스페셜 싱글이라, 빨간 리본 표지를 재생 화면에 올립니다."
+   },
+   {
+    "template": "editorial",
+    "photo": "W",
+    "crop": [
+     0,
+     0.05,
+     1,
+     0.85
+    ],
+    "basis": "소개",
+    "why": "일기장을 넘기듯 겨울의 순간을 기록한 싱글이라, 창가에 기댄 사진을 잡지 표지처럼 세웁니다.",
+    "bg": "spot"
+   }
+  ],
+  "1": [
+   {
+    "template": "cinema",
+    "photo": "M",
+    "crop": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "basis": "소개",
+    "why": "눈 내리는 겨울의 온기와 행복을 노래한 발라드라, 설산 앞에서 캠코더를 든 장면을 영화 화면처럼 겁니다."
+   },
+   {
+    "template": "gable",
+    "photo": "R",
+    "crop": [
+     0.1,
+     0,
+     0.9,
+     1
+    ],
+    "basis": "제목",
+    "why": "'겨울이 오면'을 지붕 모양 제목으로 세우고, 목도리를 두른 어스름한 방 장면을 아래 둡니다."
+   }
+  ],
+  "2": [
+   {
+    "template": "notch",
+    "photo": "W",
+    "crop": [
+     0,
+     0,
+     1,
+     0.85
+    ],
+    "basis": "소개",
+    "why": "함박눈 내리는 크리스마스의 두근거림을 그린 곡이라, 창밖을 바라보는 사진 한 장을 세웁니다."
+   },
+   {
+    "template": "cctv",
+    "photo": "X",
+    "crop": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "basis": "제목",
+    "why": "'흰 눈이 내리던 날'처럼, 눈밭 위 상자를 감시 화면 속 장면으로 짚습니다."
+   }
+  ],
+  "3": [
+   {
+    "template": "polaroid",
+    "photo": "R",
+    "crop": [
+     0.1,
+     0,
+     0.9,
+     1
+    ],
+    "basis": "소개",
+    "why": "우연히 겹친 작은 순간에서 싹트는 사랑을 그린 곡이라, 어스름한 방 장면을 폴라로이드로 꺼냅니다."
+   },
+   {
+    "template": "bloom",
+    "photo": "M",
+    "crop": [
+     0.3,
+     0,
+     1,
+     1
+    ],
+    "basis": "제목",
+    "why": "'11:11'을 크게 세우고, 캠코더를 든 사진을 작게 둡니다."
+   }
+  ],
+  "4": [
+   {
+    "template": "clipboard",
+    "photo": "W",
+    "crop": [
+     0,
+     0,
+     1,
+     0.85
+    ],
+    "basis": "위치",
+    "why": "단독 공연에서 처음 들려준 뒤 싱글을 닫는 곡이라, 창가 사진을 메모처럼 끼웁니다."
+   },
+   {
+    "template": "poster",
+    "photo": "X",
+    "crop": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "basis": "소개",
+    "why": "한 해의 끝에서 함께한 시간을 돌아보는 곡이라, 눈밭 위 상자 장면을 포스터처럼 겁니다."
+   }
+  ]
+ }
+}
