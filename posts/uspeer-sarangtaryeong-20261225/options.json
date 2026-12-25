@@ -1,0 +1,68 @@
+{
+ "photoStyle": "raw",
+ "credit": "USPEER 소속사 제공",
+ "photos": {
+  "g": {
+   "url": "https://file.osen.co.kr/article/2026/12/25/202612251207774988_6b2ddf71cc82e.jpg",
+   "page": "http://www.osen.co.kr/article/G1112927639",
+   "note": "단체 사진(흰 방, 하얀 겨울옷의 여섯 멤버)"
+  },
+  "p": {
+   "url": "https://cdn.mdtoday.co.kr/news/photo/202612/633146_344660_038.png",
+   "page": "https://www.mdtoday.co.kr/news/articleView.html?idxno=633146",
+   "note": "멤버 프로필 모음(여섯 멤버 근접)"
+  },
+  "m": {
+   "url": "https://file.osen.co.kr/article/2026/12/25/202612251207774988_6b2ddf72187ab.jpg",
+   "page": "http://www.osen.co.kr/article/G1112927639",
+   "note": "뮤직비디오 장면 모음(멤버 근접)"
+  }
+ },
+ "cards": {
+  "album": [
+   {
+    "template": "nowplaying",
+    "basis": "위치",
+    "why": "기안84와 함께한 크리스마스 스페셜 싱글 한 곡이라, 연필 그림 표지를 재생 화면에 올립니다."
+   },
+   {
+    "template": "stage",
+    "photo": "g",
+    "crop": [
+     0.15,
+     0,
+     0.85,
+     1
+    ],
+    "basis": "소개",
+    "why": "밝은 에너지에 포근한 겨울 분위기를 입힌 싱글이라, 하얀 겨울옷을 입고 모인 여섯 멤버를 공연 포스터처럼 세웁니다."
+   }
+  ],
+  "1": [
+   {
+    "template": "polaroid",
+    "photo": "p",
+    "crop": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "basis": "소개",
+    "why": "눈 오는 밤 용기를 내 마음을 전하는 설렘을 노래한 곡이라, 볼에 손을 댄 여섯 멤버의 근접 사진 모음을 폴라로이드로 꺼냅니다."
+   },
+   {
+    "template": "bloom",
+    "photo": "m",
+    "crop": [
+     0.5,
+     0,
+     1,
+     0.34
+    ],
+    "basis": "제목",
+    "why": "'사랑타령'을 크게 세우고, 뮤직비디오 속 근접 장면을 작게 둡니다."
+   }
+  ]
+ }
+}
