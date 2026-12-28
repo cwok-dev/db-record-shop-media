@@ -1,0 +1,68 @@
+{
+ "photoStyle": "raw",
+ "credit": "원헌드레드",
+ "photos": {
+  "w": {
+   "url": "https://thumbnews.nateimg.co.kr/view610///news.nateimg.co.kr/orgImg/dn/2026/12/27/news_1798374488239_1732380_m_2.jpg",
+   "page": "https://news.nate.com/view/20261227n14567",
+   "note": "9주년 콘서트(대형 화면 앞에 선 아홉 멤버)"
+  },
+  "d": {
+   "url": "https://cdn.stardailynews.co.kr/news/photo/202612/605486_606106_583.jpg",
+   "page": "https://www.stardailynews.co.kr/news/articleView.html?idxno=605486",
+   "note": "9주년 콘서트(푸른 조명 아래 퍼포먼스와 응원봉 무대)"
+  },
+  "e": {
+   "url": "https://thumbnews.nateimg.co.kr/view610///news.nateimg.co.kr/orgImg/dn/2026/12/27/news_1798374488239_1732380_m_3.jpg",
+   "page": "https://news.nate.com/view/20261227n14567",
+   "note": "9주년 콘서트(달의 위상이 이어진 무대 화면)"
+  }
+ },
+ "cards": {
+  "album": [
+   {
+    "template": "nowplaying",
+    "basis": "위치",
+    "why": "데뷔 9주년에 팬들에게 건네는 한 곡짜리 겨울 스페셜 싱글이라, 별빛이 소용돌이치는 표지를 재생 화면에 올립니다."
+   },
+   {
+    "template": "stage",
+    "photo": "w",
+    "crop": [
+     0,
+     0.1,
+     1,
+     1
+    ],
+    "basis": "소개",
+    "why": "떨어져 있어도 팀과 팬이 이어져 있다는 마음을 담은 싱글이라, 9주년 콘서트 무대에 나란히 선 아홉 멤버를 공연 포스터처럼 세웁니다."
+   }
+  ],
+  "1": [
+   {
+    "template": "cinema",
+    "photo": "d",
+    "crop": [
+     0,
+     0.1,
+     1,
+     0.5
+    ],
+    "basis": "소개",
+    "why": "서로를 끌어당기는 중력처럼 변하지 않는 마음을 노래한 곡이라, 처음 공개된 콘서트의 푸른 조명 아래 무대를 영화 화면처럼 겁니다."
+   },
+   {
+    "template": "bloom",
+    "photo": "e",
+    "crop": [
+     0.1,
+     0,
+     0.9,
+     1
+    ],
+    "basis": "제목",
+    "why": "'Gravity'를 크게 세우고, 달의 위상이 이어진 콘서트 무대 화면을 작게 둡니다."
+   }
+  ]
+ }
+}
